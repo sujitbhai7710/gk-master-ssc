@@ -1,0 +1,898 @@
+{
+  "total_questions": 3527,
+  "by_subject": {
+    "History": {
+      "count": 541,
+      "color": "#e74c3c",
+      "icon": "📜",
+      "percentage": 15.3
+    },
+    "Geography": {
+      "count": 421,
+      "color": "#27ae60",
+      "icon": "🌍",
+      "percentage": 11.9
+    },
+    "Indian Polity": {
+      "count": 433,
+      "color": "#3498db",
+      "icon": "⚖️",
+      "percentage": 12.3
+    },
+    "Indian Economy": {
+      "count": 810,
+      "color": "#f39c12",
+      "icon": "💰",
+      "percentage": 23.0
+    },
+    "Science": {
+      "count": 240,
+      "color": "#9b59b6",
+      "icon": "🔬",
+      "percentage": 6.8
+    },
+    "Static GK": {
+      "count": 1082,
+      "color": "#1abc9c",
+      "icon": "📚",
+      "percentage": 30.7
+    }
+  },
+  "by_era": {
+    "History - Ancient History": 235,
+    "History - Medieval History": 150,
+    "History - Modern History": 156,
+    "Geography - Geography": 421,
+    "Indian Polity - Indian Polity": 433,
+    "Indian Economy - Indian Economy": 810,
+    "Science - Physics": 92,
+    "Science - Chemistry": 36,
+    "Science - Biology": 112,
+    "Static GK - Static GK": 1082
+  },
+  "by_chapter": {
+    "History - Ancient History - 01 Archaeological Evidence": 2,
+    "History - Ancient History - 02 Harappan Civilization": 21,
+    "History - Ancient History - 03 Vedic Period": 25,
+    "History - Ancient History - 04 Jainism and Buddhism": 13,
+    "History - Ancient History - 05 Mahajanapadas and Magadha Empire": 12,
+    "History - Ancient History - 06 Mauryan Empire": 17,
+    "History - Ancient History - 07 Post Mauryan Period": 5,
+    "History - Ancient History - 08 Gupta Empire": 24,
+    "History - Ancient History - 09 Post-Gupta Period": 5,
+    "History - Ancient History - 10 Sangam Era": 15,
+    "History - Ancient History - 11 States of South India": 11,
+    "History - Ancient History - 12 States of North India": 4,
+    "History - Ancient History - 13 Ancient Architecture": 54,
+    "History - Ancient History - 14 Miscellaneous": 27,
+    "History - Medieval History - 01 Arab invasions": 5,
+    "History - Medieval History - 02 Delhi Sultanate": 28,
+    "History - Medieval History - 03 Vijayanagar Empire": 10,
+    "History - Medieval History - 04 Mughal Empire": 62,
+    "History - Medieval History - 05 Maratha Empire": 11,
+    "History - Medieval History - 06 Miscellaneous": 34,
+    "History - Modern History - 01 Establishment of British Supremacy": 16,
+    "History - Modern History - 02 New Autonomous State": 8,
+    "History - Modern History - 03 British Administrative Structure": 27,
+    "History - Modern History - 04 Major Rebellion": 20,
+    "History - Modern History - 05 Development of Education & Press": 3,
+    "History - Modern History - 06 Religious & Social Reform Movements": 7,
+    "History - Modern History - 07 Struggle for Swaraj": 9,
+    "History - Modern History - 08 Gandhian Movements": 4,
+    "History - Modern History - 09 National Movement": 21,
+    "History - Modern History - 10 Governors, Governor-Generals & Viceroys": 11,
+    "History - Modern History - 11 Miscellaneous": 30,
+    "Geography - Geography - 01 India's Physical Features and Geographical Location": 6,
+    "Geography - Geography - 02 Mountainous Region and Plateaus": 13,
+    "Geography - Geography - 03 Plains": 5,
+    "Geography - Geography - 04 Eastern And Western Ghats": 5,
+    "Geography - Geography - 05 Climate of India": 13,
+    "Geography - Geography - 06 Rivers of India": 15,
+    "Geography - Geography - 07 Lake, Waterfall and Dam": 8,
+    "Geography - Geography - 08 Soils in India": 3,
+    "Geography - Geography - 09 Agriculture & Irrigation": 22,
+    "Geography - Geography - 10 Mineral & Energy Resources": 44,
+    "Geography - Geography - 11 The Industries & Industrial Sectors": 11,
+    "Geography - Geography - 12 Transport & Communication": 39,
+    "Geography - Geography - 13 The Universe & Solar System": 27,
+    "Geography - Geography - 14 Earth": 9,
+    "Geography - Geography - 15 Plate Tectonics Theory": 2,
+    "Geography - Geography - 16 Earthquake & Volcano": 4,
+    "Geography - Geography - 17 Lithosphere": 24,
+    "Geography - Geography - 18 Hydrosphere": 4,
+    "Geography - Geography - 19 Atmosphere": 26,
+    "Geography - Geography - 20 Conservation of Natural Resources": 26,
+    "Geography - Geography - 21 Global Warming And Climate Change": 27,
+    "Geography - Geography - 22 Wildlife Conservation": 25,
+    "Geography - Geography - 23 Ecosystem": 18,
+    "Geography - Geography - 24 Miscellaneous": 45,
+    "Indian Polity - Indian Polity - 01 Constitutional Development of India": 18,
+    "Indian Polity - Indian Polity - 02 Making of the Indian Constitution": 9,
+    "Indian Polity - Indian Polity - 03 Sources of the Indian Constitution": 7,
+    "Indian Polity - Indian Polity - 04 Features of the Indian Constitution": 7,
+    "Indian Polity - Indian Polity - 05 Preamble": 3,
+    "Indian Polity - Indian Polity - 06 The Union & its Territory": 9,
+    "Indian Polity - Indian Polity - 07 Fundamental Rights": 15,
+    "Indian Polity - Indian Polity - 08 Directive Principles Of State Policy": 10,
+    "Indian Polity - Indian Polity - 09 Fundamental Duties": 5,
+    "Indian Polity - Indian Polity - 10 Union": 59,
+    "Indian Polity - Indian Polity - 11 State": 14,
+    "Indian Polity - Indian Polity - 12 Judiciary": 16,
+    "Indian Polity - Indian Polity - 13 Centre State Relations": 43,
+    "Indian Polity - Indian Polity - 14 Emergency": 14,
+    "Indian Polity - Indian Polity - 15 Constitutional Amendment": 19,
+    "Indian Polity - Indian Polity - 16 Constitutional Bodies": 14,
+    "Indian Polity - Indian Polity - 17 Important Parts, Articles & Schedules": 56,
+    "Indian Polity - Indian Polity - 18 New Indian Laws, (BSA, BNS, BNSS) 2023": 81,
+    "Indian Polity - Indian Polity - 19 Miscellaneous": 34,
+    "Indian Economy - Indian Economy - 01 Fundamental Principles of Economy": 47,
+    "Indian Economy - Indian Economy - 02 National Income": 19,
+    "Indian Economy - Indian Economy - 03 Money and Banking": 30,
+    "Indian Economy - Indian Economy - 04 Indian Tax System": 15,
+    "Indian Economy - Indian Economy - 05 Public Finance": 57,
+    "Indian Economy - Indian Economy - 06 Economic Planning & Institutions": 63,
+    "Indian Economy - Indian Economy - 07 Inflation": 7,
+    "Indian Economy - Indian Economy - 08 Poverty & Unemployment": 5,
+    "Indian Economy - Indian Economy - 09 Agriculture and Food Management": 24,
+    "Indian Economy - Indian Economy - 10 Industry and Infrastructure": 58,
+    "Indian Economy - Indian Economy - 11 Foreign Trade & International Institutions": 33,
+    "Indian Economy - Indian Economy - 12 New Economic Policy (NEP) 1991": 46,
+    "Indian Economy - Indian Economy - 13 National Financial Institutions": 4,
+    "Indian Economy - Indian Economy - 14 Demography": 101,
+    "Indian Economy - Indian Economy - 15 Important Indices": 95,
+    "Indian Economy - Indian Economy - 16 Schemes/Missions/Programmes/Initiatives/Portals": 170,
+    "Indian Economy - Indian Economy - 17 Miscellaneous": 36,
+    "Science - Physics - 01 Physical Quantities, Units and Dimensions": 3,
+    "Science - Physics - 02 Force, Work and Energy": 18,
+    "Science - Physics - 03 Motion": 19,
+    "Science - Physics - 04 Current": 17,
+    "Science - Physics - 05 Light": 9,
+    "Science - Physics - 06 Sound": 9,
+    "Science - Physics - 07 Heat": 5,
+    "Science - Physics - 08 Miscellaneous": 12,
+    "Science - Chemistry - 01 Properties of Matter": 14,
+    "Science - Chemistry - 02 Chemical Reactions": 3,
+    "Science - Chemistry - 03 Acid and Base": 3,
+    "Science - Chemistry - 04 Atom": 9,
+    "Science - Chemistry - 05 Miscellaneous": 7,
+    "Science - Biology - 01 Micro-Organisms": 5,
+    "Science - Biology - 02 Cell": 15,
+    "Science - Biology - 03 Tissue": 7,
+    "Science - Biology - 04 Human Physiology": 29,
+    "Science - Biology - 05 Plant Physiology": 12,
+    "Science - Biology - 06 Hormones and Enzymes": 13,
+    "Science - Biology - 07 Protein, vitamin and Mineral": 6,
+    "Science - Biology - 08 Disease, causes and symptoms": 3,
+    "Science - Biology - 09 Genetics": 8,
+    "Science - Biology - 10 Miscellaneous": 14,
+    "Static GK - Static GK - 01 Art and Culture": 227,
+    "Static GK - Static GK - 02 Fairs and Festivals": 95,
+    "Static GK - Static GK - 03 Books And Authors": 123,
+    "Static GK - Static GK - 04 Sports": 285,
+    "Static GK - Static GK - 05 Awards & Honors": 56,
+    "Static GK - Static GK - 06 Important Days & Themes": 5,
+    "Static GK - Static GK - 07 Science And Technology": 155,
+    "Static GK - Static GK - 08 International Organizations": 68,
+    "Static GK - Static GK - 09 Major Organization & Institution of India": 11,
+    "Static GK - Static GK - 10 UNESCO World Heritage Sites In India": 6,
+    "Static GK - Static GK - 11 Computer": 4,
+    "Static GK - Static GK - 12 Miscellaneous": 47
+  },
+  "by_category": {
+    "hist-01": {
+      "name": "Prehistoric Period & Indus Valley Civilization",
+      "subject": "History",
+      "count": 23
+    },
+    "hist-02": {
+      "name": "Vedic Age & Aryan Society",
+      "subject": "History",
+      "count": 25
+    },
+    "hist-03": {
+      "name": "Mahajanapadas, Buddhism & Jainism",
+      "subject": "History",
+      "count": 25
+    },
+    "hist-04": {
+      "name": "Mauryan Empire",
+      "subject": "History",
+      "count": 17
+    },
+    "hist-05": {
+      "name": "Post-Mauryan Period",
+      "subject": "History",
+      "count": 5
+    },
+    "hist-06": {
+      "name": "Gupta & Post-Gupta Period",
+      "subject": "History",
+      "count": 29
+    },
+    "hist-07": {
+      "name": "Southern & Deccan Dynasties",
+      "subject": "History",
+      "count": 26
+    },
+    "hist-08": {
+      "name": "Early Medieval India & Rajput Period",
+      "subject": "History",
+      "count": 9
+    },
+    "hist-09": {
+      "name": "Delhi Sultanate",
+      "subject": "History",
+      "count": 28
+    },
+    "hist-10": {
+      "name": "Vijayanagara & Bahmani Empires",
+      "subject": "History",
+      "count": 10
+    },
+    "hist-11": {
+      "name": "Mughal Empire",
+      "subject": "History",
+      "count": 62
+    },
+    "hist-12": {
+      "name": "Maratha, Sikh & Other Regional Powers",
+      "subject": "History",
+      "count": 11
+    },
+    "hist-13": {
+      "name": "Bhakti & Sufi Movements",
+      "subject": "History",
+      "count": 91
+    },
+    "hist-14": {
+      "name": "Advent of Europeans & Establishment of British Rule",
+      "subject": "History",
+      "count": 24
+    },
+    "hist-15": {
+      "name": "British Acts, Policies & Land Revenue Systems",
+      "subject": "History",
+      "count": 27
+    },
+    "hist-16": {
+      "name": "Governor-Generals & Viceroys",
+      "subject": "History",
+      "count": 11
+    },
+    "hist-17": {
+      "name": "Revolt of 1857 & Major Rebellions",
+      "subject": "History",
+      "count": 20
+    },
+    "hist-18": {
+      "name": "Socio-Religious Reform Movements",
+      "subject": "History",
+      "count": 7
+    },
+    "hist-19": {
+      "name": "Indian National Congress & Early Nationalist Phase",
+      "subject": "History",
+      "count": 9
+    },
+    "hist-20": {
+      "name": "Revolutionary Movements",
+      "subject": "History",
+      "count": 21
+    },
+    "hist-21": {
+      "name": "Gandhian Era & Mass Movements",
+      "subject": "History",
+      "count": 4
+    },
+    "hist-22": {
+      "name": "Independence, Partition & Post-Independence India",
+      "subject": "History",
+      "count": 21
+    },
+    "hist-23": {
+      "name": "Indian Art, Architecture & Sculpture",
+      "subject": "History",
+      "count": 54
+    },
+    "hist-24": {
+      "name": "Indian Dance, Music & Performing Arts",
+      "subject": "History",
+      "count": 91
+    },
+    "hist-25": {
+      "name": "World History & Miscellaneous",
+      "subject": "History",
+      "count": 91
+    },
+    "geo-01": {
+      "name": "India: Location, Boundaries & Administrative Setup",
+      "subject": "Geography",
+      "count": 6
+    },
+    "geo-02": {
+      "name": "Physiographic Divisions of India",
+      "subject": "Geography",
+      "count": 6
+    },
+    "geo-03": {
+      "name": "The Himalayas",
+      "subject": "Geography",
+      "count": 13
+    },
+    "geo-04": {
+      "name": "Peninsular Plateau & Indian Plateaus",
+      "subject": "Geography",
+      "count": 13
+    },
+    "geo-05": {
+      "name": "Northern Plains of India",
+      "subject": "Geography",
+      "count": 5
+    },
+    "geo-06": {
+      "name": "Eastern & Western Ghats",
+      "subject": "Geography",
+      "count": 5
+    },
+    "geo-07": {
+      "name": "Coastal Plains & Islands",
+      "subject": "Geography",
+      "count": 5
+    },
+    "geo-08": {
+      "name": "Climate of India",
+      "subject": "Geography",
+      "count": 13
+    },
+    "geo-09": {
+      "name": "Himalayan River Systems",
+      "subject": "Geography",
+      "count": 15
+    },
+    "geo-10": {
+      "name": "Peninsular River Systems",
+      "subject": "Geography",
+      "count": 15
+    },
+    "geo-11": {
+      "name": "River Interlinking & Inland Waterways",
+      "subject": "Geography",
+      "count": 15
+    },
+    "geo-12": {
+      "name": "Lakes of India",
+      "subject": "Geography",
+      "count": 8
+    },
+    "geo-13": {
+      "name": "Waterfalls of India",
+      "subject": "Geography",
+      "count": 8
+    },
+    "geo-14": {
+      "name": "Dams, Barrages & River Valley Projects",
+      "subject": "Geography",
+      "count": 8
+    },
+    "geo-15": {
+      "name": "Soils of India",
+      "subject": "Geography",
+      "count": 3
+    },
+    "geo-16": {
+      "name": "Agriculture & Cropping Patterns",
+      "subject": "Geography",
+      "count": 22
+    },
+    "geo-17": {
+      "name": "Irrigation & Food Management",
+      "subject": "Geography",
+      "count": 22
+    },
+    "geo-18": {
+      "name": "Mineral Resources of India",
+      "subject": "Geography",
+      "count": 44
+    },
+    "geo-19": {
+      "name": "Energy Resources",
+      "subject": "Geography",
+      "count": 44
+    },
+    "geo-20": {
+      "name": "Industries & Industrial Regions",
+      "subject": "Geography",
+      "count": 11
+    },
+    "geo-21": {
+      "name": "Transport & Communication",
+      "subject": "Geography",
+      "count": 39
+    },
+    "geo-22": {
+      "name": "The Universe & Solar System",
+      "subject": "Geography",
+      "count": 27
+    },
+    "geo-23": {
+      "name": "The Earth: Shape, Motions & Time",
+      "subject": "Geography",
+      "count": 9
+    },
+    "geo-24": {
+      "name": "Interior of the Earth & Rocks",
+      "subject": "Geography",
+      "count": 9
+    },
+    "geo-25": {
+      "name": "Plate Tectonics & Continental Drift",
+      "subject": "Geography",
+      "count": 2
+    },
+    "geo-26": {
+      "name": "Earthquakes & Volcanoes",
+      "subject": "Geography",
+      "count": 4
+    },
+    "geo-27": {
+      "name": "Landforms & Geomorphic Processes",
+      "subject": "Geography",
+      "count": 24
+    },
+    "geo-28": {
+      "name": "Hydrosphere & Oceans",
+      "subject": "Geography",
+      "count": 4
+    },
+    "geo-29": {
+      "name": "Atmosphere & Weather",
+      "subject": "Geography",
+      "count": 26
+    },
+    "geo-30": {
+      "name": "Ecosystem, Environment & Conservation",
+      "subject": "Geography",
+      "count": 96
+    },
+    "geo-31": {
+      "name": "World Geography & Miscellaneous",
+      "subject": "Geography",
+      "count": 45
+    },
+    "pol-01": {
+      "name": "Constitutional Development of India",
+      "subject": "Indian Polity",
+      "count": 18
+    },
+    "pol-02": {
+      "name": "Making of the Indian Constitution",
+      "subject": "Indian Polity",
+      "count": 9
+    },
+    "pol-03": {
+      "name": "Sources of the Indian Constitution",
+      "subject": "Indian Polity",
+      "count": 7
+    },
+    "pol-04": {
+      "name": "Salient Features of the Indian Constitution",
+      "subject": "Indian Polity",
+      "count": 7
+    },
+    "pol-05": {
+      "name": "The Preamble",
+      "subject": "Indian Polity",
+      "count": 3
+    },
+    "pol-06": {
+      "name": "Union & its Territory (Articles 1-4)",
+      "subject": "Indian Polity",
+      "count": 9
+    },
+    "pol-07": {
+      "name": "Fundamental Rights (Part III, Articles 12-35)",
+      "subject": "Indian Polity",
+      "count": 15
+    },
+    "pol-08": {
+      "name": "Directive Principles of State Policy (Part IV)",
+      "subject": "Indian Polity",
+      "count": 10
+    },
+    "pol-09": {
+      "name": "Fundamental Duties (Article 51A)",
+      "subject": "Indian Polity",
+      "count": 5
+    },
+    "pol-10": {
+      "name": "Union Executive",
+      "subject": "Indian Polity",
+      "count": 59
+    },
+    "pol-11": {
+      "name": "Union Legislature (Parliament)",
+      "subject": "Indian Polity",
+      "count": 59
+    },
+    "pol-12": {
+      "name": "State Executive & Legislature",
+      "subject": "Indian Polity",
+      "count": 14
+    },
+    "pol-13": {
+      "name": "The Judiciary",
+      "subject": "Indian Polity",
+      "count": 16
+    },
+    "pol-14": {
+      "name": "Centre-State Relations",
+      "subject": "Indian Polity",
+      "count": 43
+    },
+    "pol-15": {
+      "name": "Emergency Provisions (Articles 352-360)",
+      "subject": "Indian Polity",
+      "count": 14
+    },
+    "pol-16": {
+      "name": "Constitutional Amendments",
+      "subject": "Indian Polity",
+      "count": 19
+    },
+    "pol-17": {
+      "name": "Constitutional Bodies",
+      "subject": "Indian Polity",
+      "count": 14
+    },
+    "pol-18": {
+      "name": "Statutory Bodies, Local Government & Panchayati Raj",
+      "subject": "Indian Polity",
+      "count": 56
+    },
+    "pol-19": {
+      "name": "New Criminal Laws 2023 (BNS, BNSS, BSA)",
+      "subject": "Indian Polity",
+      "count": 81
+    },
+    "pol-20": {
+      "name": "Miscellaneous Polity",
+      "subject": "Indian Polity",
+      "count": 34
+    },
+    "econ-01": {
+      "name": "Basic Concepts & Fundamentals of Economics",
+      "subject": "Indian Economy",
+      "count": 47
+    },
+    "econ-02": {
+      "name": "National Income Accounting",
+      "subject": "Indian Economy",
+      "count": 19
+    },
+    "econ-03": {
+      "name": "Money: Concept, Types & Supply",
+      "subject": "Indian Economy",
+      "count": 30
+    },
+    "econ-04": {
+      "name": "Banking System in India",
+      "subject": "Indian Economy",
+      "count": 30
+    },
+    "econ-05": {
+      "name": "RBI & Monetary Policy",
+      "subject": "Indian Economy",
+      "count": 30
+    },
+    "econ-06": {
+      "name": "Indian Tax System",
+      "subject": "Indian Economy",
+      "count": 15
+    },
+    "econ-07": {
+      "name": "Public Finance & Budget",
+      "subject": "Indian Economy",
+      "count": 57
+    },
+    "econ-08": {
+      "name": "Economic Planning & Institutions",
+      "subject": "Indian Economy",
+      "count": 63
+    },
+    "econ-09": {
+      "name": "Inflation",
+      "subject": "Indian Economy",
+      "count": 7
+    },
+    "econ-10": {
+      "name": "Poverty",
+      "subject": "Indian Economy",
+      "count": 5
+    },
+    "econ-11": {
+      "name": "Unemployment",
+      "subject": "Indian Economy",
+      "count": 5
+    },
+    "econ-12": {
+      "name": "Agriculture & Food Management",
+      "subject": "Indian Economy",
+      "count": 24
+    },
+    "econ-13": {
+      "name": "Industry & Infrastructure",
+      "subject": "Indian Economy",
+      "count": 58
+    },
+    "econ-14": {
+      "name": "Foreign Trade & Balance of Payments",
+      "subject": "Indian Economy",
+      "count": 33
+    },
+    "econ-15": {
+      "name": "International Economic Institutions",
+      "subject": "Indian Economy",
+      "count": 33
+    },
+    "econ-16": {
+      "name": "New Economic Policy (NEP) 1991 & LPG Reforms",
+      "subject": "Indian Economy",
+      "count": 46
+    },
+    "econ-17": {
+      "name": "Financial Regulators, Markets & Institutions",
+      "subject": "Indian Economy",
+      "count": 4
+    },
+    "econ-18": {
+      "name": "Demography & Human Development",
+      "subject": "Indian Economy",
+      "count": 101
+    },
+    "econ-19": {
+      "name": "Important Economic Indices & Reports",
+      "subject": "Indian Economy",
+      "count": 95
+    },
+    "econ-20": {
+      "name": "Government Schemes, Missions & Portals",
+      "subject": "Indian Economy",
+      "count": 170
+    },
+    "econ-21": {
+      "name": "Miscellaneous Economy",
+      "subject": "Indian Economy",
+      "count": 36
+    },
+    "sci-phy-01": {
+      "name": "Units, Measurements & Dimensions",
+      "subject": "Science",
+      "count": 3
+    },
+    "sci-phy-02": {
+      "name": "Motion & Laws of Motion",
+      "subject": "Science",
+      "count": 19
+    },
+    "sci-phy-03": {
+      "name": "Gravitation & Celestial Mechanics",
+      "subject": "Science",
+      "count": 37
+    },
+    "sci-phy-04": {
+      "name": "Work, Energy & Power",
+      "subject": "Science",
+      "count": 18
+    },
+    "sci-phy-05": {
+      "name": "Properties of Matter, Pressure & Machines",
+      "subject": "Science",
+      "count": 18
+    },
+    "sci-phy-06": {
+      "name": "Heat & Thermodynamics",
+      "subject": "Science",
+      "count": 5
+    },
+    "sci-phy-07": {
+      "name": "Light & Optics",
+      "subject": "Science",
+      "count": 9
+    },
+    "sci-phy-08": {
+      "name": "Sound & Wave Motion",
+      "subject": "Science",
+      "count": 9
+    },
+    "sci-phy-09": {
+      "name": "Electricity & Magnetism",
+      "subject": "Science",
+      "count": 17
+    },
+    "sci-phy-10": {
+      "name": "Modern Physics & Miscellaneous",
+      "subject": "Science",
+      "count": 33
+    },
+    "sci-che-01": {
+      "name": "Matter & Its Properties",
+      "subject": "Science",
+      "count": 14
+    },
+    "sci-che-02": {
+      "name": "Atomic Structure",
+      "subject": "Science",
+      "count": 9
+    },
+    "sci-che-03": {
+      "name": "Periodic Table & Chemical Bonding",
+      "subject": "Science",
+      "count": 9
+    },
+    "sci-che-04": {
+      "name": "Chemical Reactions & Equations",
+      "subject": "Science",
+      "count": 3
+    },
+    "sci-che-05": {
+      "name": "Acids, Bases & Salts",
+      "subject": "Science",
+      "count": 3
+    },
+    "sci-che-06": {
+      "name": "Carbon & Organic Chemistry",
+      "subject": "Science",
+      "count": 33
+    },
+    "sci-che-07": {
+      "name": "Everyday Chemistry & Materials",
+      "subject": "Science",
+      "count": 33
+    },
+    "sci-bio-01": {
+      "name": "Cell Biology",
+      "subject": "Science",
+      "count": 15
+    },
+    "sci-bio-02": {
+      "name": "Tissues",
+      "subject": "Science",
+      "count": 7
+    },
+    "sci-bio-03": {
+      "name": "Micro-Organisms",
+      "subject": "Science",
+      "count": 5
+    },
+    "sci-bio-04": {
+      "name": "Plant Physiology & Botany",
+      "subject": "Science",
+      "count": 12
+    },
+    "sci-bio-05": {
+      "name": "Digestive & Excretory Systems",
+      "subject": "Science",
+      "count": 29
+    },
+    "sci-bio-06": {
+      "name": "Respiratory & Circulatory Systems",
+      "subject": "Science",
+      "count": 29
+    },
+    "sci-bio-07": {
+      "name": "Nervous & Endocrine Systems",
+      "subject": "Science",
+      "count": 42
+    },
+    "sci-bio-08": {
+      "name": "Skeletal, Muscular, Reproductive & Immune Systems",
+      "subject": "Science",
+      "count": 29
+    },
+    "sci-bio-09": {
+      "name": "Hormones & Enzymes",
+      "subject": "Science",
+      "count": 13
+    },
+    "sci-bio-10": {
+      "name": "Nutrition: Proteins, Vitamins & Minerals",
+      "subject": "Science",
+      "count": 6
+    },
+    "sci-bio-11": {
+      "name": "Diseases: Causes, Symptoms & Prevention",
+      "subject": "Science",
+      "count": 3
+    },
+    "sci-bio-12": {
+      "name": "Genetics & Evolution",
+      "subject": "Science",
+      "count": 8
+    },
+    "sci-bio-13": {
+      "name": "Ecology & Miscellaneous Biology",
+      "subject": "Science",
+      "count": 33
+    },
+    "stat-01": {
+      "name": "Indian Classical & Folk Dance Forms",
+      "subject": "Static GK",
+      "count": 227
+    },
+    "stat-02": {
+      "name": "Indian Music & Musical Instruments",
+      "subject": "Static GK",
+      "count": 227
+    },
+    "stat-03": {
+      "name": "Indian Painting Schools",
+      "subject": "Static GK",
+      "count": 227
+    },
+    "stat-04": {
+      "name": "Indian Architecture & Sculpture",
+      "subject": "Static GK",
+      "count": 227
+    },
+    "stat-05": {
+      "name": "Indian Literature, Languages & Theatre",
+      "subject": "Static GK",
+      "count": 227
+    },
+    "stat-06": {
+      "name": "Fairs & Festivals of India",
+      "subject": "Static GK",
+      "count": 95
+    },
+    "stat-07": {
+      "name": "Books & Authors",
+      "subject": "Static GK",
+      "count": 123
+    },
+    "stat-08": {
+      "name": "Sports & Games",
+      "subject": "Static GK",
+      "count": 285
+    },
+    "stat-09": {
+      "name": "Awards & Honours",
+      "subject": "Static GK",
+      "count": 56
+    },
+    "stat-10": {
+      "name": "Important Days & Themes",
+      "subject": "Static GK",
+      "count": 5
+    },
+    "stat-11": {
+      "name": "Science & Technology, Space & Defence",
+      "subject": "Static GK",
+      "count": 155
+    },
+    "stat-12": {
+      "name": "International Organizations",
+      "subject": "Static GK",
+      "count": 68
+    },
+    "stat-13": {
+      "name": "Major Indian Organizations & Institutions",
+      "subject": "Static GK",
+      "count": 11
+    },
+    "stat-14": {
+      "name": "UNESCO World Heritage Sites in India",
+      "subject": "Static GK",
+      "count": 6
+    },
+    "stat-15": {
+      "name": "Computer & Information Technology",
+      "subject": "Static GK",
+      "count": 4
+    },
+    "stat-16": {
+      "name": "Miscellaneous Static GK",
+      "subject": "Static GK",
+      "count": 47
+    }
+  }
+}
